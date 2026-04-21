@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Project</string>
+    <string name="hello_world">Hello World!</string>
+
+    <string name="my_app">My app!</string>
+    <string name="reflection">Reflection insight</string>
+    <string name="insight">You most frequently write lesson about</string>
+
+
+</resources>

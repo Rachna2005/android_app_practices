@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#FF0000FF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFDE21</color>
+    <color name="light_blue">#FFC7DEFC</color>
+    <color name="purple">#FF9FA8F5</color>
+    <color name="light_green">#FFECF8F5</color>
+    <color name="cream">#FFFFF6E5</color>
+    <color name="light_purple">#FFEEF0FD</color>
+    <color name="grey">#FFA5A5A5</color>
+
+
+</resources>
