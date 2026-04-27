@@ -8,6 +8,7 @@ import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 
 import io.kess.firstproject.databinding.ActivityMainBinding;
+import io.kess.firstproject.ui.app_home.AppHomeActivity;
 import io.kess.firstproject.ui.profile.ProfileActivity;
 import io.kess.firstproject.util.Util;
 
@@ -49,6 +50,14 @@ public class HomeActivity extends AppCompatActivity {
                 Intent intent=new Intent(HomeActivity.this, ProfileActivity.class);
                 startActivity(intent);
 
+            }
+        });
+
+        binding.openAppHomePage.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, AppHomeActivity.class);
+                startActivity(intent);
             }
         });
 

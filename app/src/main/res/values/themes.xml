@@ -9,5 +9,9 @@
     <style name="CircleImageStyle">
         <item name="cornerSize">50%</item>
     </style>
+    <style name="ToolbarTitleBold">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
 
 </resources>

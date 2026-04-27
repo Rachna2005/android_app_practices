@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FirstProject">
         <activity
+            android:name=".ui.app_create.AppCreateActivity"
+            android:exported="false" />
+        <activity
             android:name=".ui.app_home.AppHomeActivity"
             android:exported="false" />
         <activity

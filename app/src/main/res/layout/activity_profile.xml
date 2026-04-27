@@ -5,59 +5,58 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".ui.profile.ProfileActivity"
-    >
+    tools:context=".ui.profile.ProfileActivity">
+
 
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/yellow"
-        />
+        android:background="@color/yellow" />
 
     <ImageView
         android:id="@+id/actionBack"
         android:layout_width="40dp"
         android:layout_height="40dp"
-        android:src="@drawable/baseline_arrow_back_24"
         android:layout_margin="10dp"
+        android:src="@drawable/baseline_arrow_back_24"
+
         />
 
-<!--    <ImageView-->
-<!--        android:layout_width="100dp"-->
-<!--        android:layout_height="100dp"-->
-<!--        android:src="@drawable/images_profile"-->
-<!--        android:layout_centerHorizontal="true"-->
-<!--        android:layout_marginTop="100dp"-->
-<!--        android:scaleType="centerCrop"-->
+    <!--    <ImageView-->
+    <!--        android:layout_width="100dp"-->
+    <!--        android:layout_height="100dp"-->
+    <!--        android:src="@drawable/images_profile"-->
+    <!--        android:layout_centerHorizontal="true"-->
+    <!--        android:layout_marginTop="100dp"-->
+    <!--        android:scaleType="centerCrop"-->
 
-<!--        />-->
+    <!--        />-->
     <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/profile"
         android:layout_width="200dp"
         android:layout_height="200dp"
-        android:src="@drawable/images_profile"
-        app:shapeAppearanceOverlay="@style/CircleImageStyle"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="100dp"
-/>
+        android:src="@drawable/images_profile"
+        app:shapeAppearanceOverlay="@style/CircleImageStyle" />
 
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        />
+        android:layout_centerInParent="true" />
+
     <Button
         android:id="@+id/openDetail"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        android:text="see detail"
+        android:layout_below="@id/profile"
+        android:layout_centerHorizontal="true"
         android:backgroundTint="@color/blue"
+        android:text="see detail"
+        android:layout_marginTop="10dp"
 
         />
-
-
-
 
 
 </RelativeLayout>
